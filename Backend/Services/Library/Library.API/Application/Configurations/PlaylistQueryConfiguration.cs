@@ -6,7 +6,7 @@
         /// this is the maximum number of non-avaialble videos that can be placed at the beginning
         /// to cause the search for the first available video to fail.
         /// <para>
-        /// A similar number for StreamHub is 10.
+        /// StreamHub uses 10 as the tolerance value.
         /// You can try to create a non-private playlist and add 10 private videos in front of a non-private video.
         /// Share the playlist to other user. The other user will fail to navigate to the
         /// first non-private video by clicking the playlist in his library page.</para>
