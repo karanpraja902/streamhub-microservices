@@ -1,6 +1,6 @@
-# StreamHub - StreamHub Microservices
+# StreamHub Microservices
 
-This repository contains a StreamHub Microservices microservices application built with .NET 7 and Angular 14.
+This repository contains StreamHub, a video streaming microservices application built with .NET 7 and Angular 14.
 
 ![Screenshot](Images/Screenshots/1.png)
 
@@ -285,9 +285,9 @@ The SPA (Single Page Application) is built using Angular, Angular Material, Ngrx
 
 ## Demo Video
 
-[![StreamHub Microservices Application Demo](http://img.youtube.com/vi/-3ABN57sjqA/0.jpg)](https://www.youtube.com/watch?v=-3ABN57sjqA "StreamHub Microservices Application Demo")
+[![StreamHub Microservices Demo](http://img.youtube.com/vi/-3ABN57sjqA/0.jpg)](https://www.youtube.com/watch?v=-3ABN57sjqA "StreamHub Microservices Demo")
 
-[StreamHub Microservices Application Demo Video](https://www.youtube.com/watch?v=-3ABN57sjqA)
+[StreamHub Microservices Demo Video](https://www.youtube.com/watch?v=-3ABN57sjqA)
 
 ## Running with Docker
 
